@@ -1,0 +1,25 @@
+{
+  "name": "athenous-google-ad-library",
+  "displayName": "Athenous for Google Ad Library",
+  "version": "1.0.0",
+  "description": "Study competitors' Google ads that you paste from the Google Ads Transparency Center: advertiser read, message map, ad to page match, and an original ad brief. Works on the ads you paste, with no account. Optional: connect Athenous to read public landing pages. Not made or endorsed by Google.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-google-ad-library",
+  "documentationUrl": "https://github.com/Athenous/athenous-google-ad-library#readme",
+  "supportUrl": "https://athenous.io/contact/",
+  "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
+  "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
+  "repository": "https://github.com/Athenous/athenous-google-ad-library",
+  "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "google-ads-transparency",
+    "ad-library",
+    "competitor-ads",
+    "competitor-analysis",
+    "search-ads"
+  ]
+}

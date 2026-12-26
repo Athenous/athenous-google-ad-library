@@ -1,0 +1,16 @@
+{
+  "name": "athenous-google-ad-library",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Study competitors' Google ads that you paste from the Google Ads Transparency Center: advertiser read, message map, ad to page match, and an original ad brief."
+  },
+  "plugins": [
+    {
+      "name": "athenous-google-ad-library",
+      "source": "./",
+      "description": "Study competitors' Google ads that you paste from the Google Ads Transparency Center: advertiser read, message map, ad to page match, and an original ad brief. Works on the ads you paste, with no account. Optional: connect Athenous to read public landing pages. Not made or endorsed by Google."
+    }
+  ]
+}
